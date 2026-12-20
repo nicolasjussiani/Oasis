@@ -5,20 +5,12 @@
       "root": "packages/oasis-storefront",
       "framework": "vite"
     },
-    "dashboard": {
-      "root": "packages/dashboard-starter",
-      "framework": "vite"
-    },
     "sellers": {
       "root": "packages/seller-dashboard-starter",
       "framework": "vite"
     }
   },
   "rewrites": [
-    {
-      "source": "/admin/(.*)",
-      "destination": { "service": "dashboard" }
-    },
     {
       "source": "/sellers/(.*)",
       "destination": { "service": "sellers" }

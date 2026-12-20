@@ -1,5 +1,6 @@
 import {
   Flame,
+  Lock,
   MessageCircle,
   Search,
   ShoppingBag,
@@ -7,16 +8,22 @@ import {
   X,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { AdminPanel } from "./components/AdminPanel";
 import { CartDrawer } from "./components/CartDrawer";
 import { ProductModal } from "./components/ProductModal";
 import {
   CATEGORIES,
-  PRODUCTS,
   type Product,
   type ProductOption,
-  STORE_INFO,
 } from "./data/catalog";
 import { type CartItem, computeCartTotals, formatBRL } from "./utils/format";
+import {
+  loadProducts,
+  loadSettings,
+  saveProducts,
+  saveSettings,
+  type StoreSettings,
+} from "./utils/storeStorage";
 
 const CART_STORAGE_KEY = "oasis_lounge_cart_v1";
 
@@ -31,13 +38,33 @@ function loadCart(): CartItem[] {
   }
 }
 
+function isAdminRoute(): boolean {
+  const path = window.location.pathname.toLowerCase();
+  const hash = window.location.hash.toLowerCase();
+  return path === "/admin" || path.startsWith("/admin/") || hash === "#admin";
+}
+
 export function App() {
+  const [showAdmin, setShowAdmin] = useState<boolean>(isAdminRoute);
+  const [products, setProducts] = useState<Product[]>(loadProducts);
+  const [settings, setSettings] = useState<StoreSettings>(loadSettings);
+
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [search, setSearch] = useState("");
   const [activeProduct, setActiveProduct] = useState<Product | null>(null);
   const [cartOpen, setCartOpen] = useState(false);
   const [cart, setCart] = useState<CartItem[]>(loadCart);
   const [toast, setToast] = useState<string | null>(null);
+
+  useEffect(() => {
+    const onPopState = () => setShowAdmin(isAdminRoute());
+    window.addEventListener("popstate", onPopState);
+    window.addEventListener("hashchange", onPopState);
+    return () => {
+      window.removeEventListener("popstate", onPopState);
+      window.removeEventListener("hashchange", onPopState);
+    };
+  }, []);
 
   useEffect(() => {
     try {
@@ -53,14 +80,31 @@ export function App() {
     return () => window.clearTimeout(t);
   }, [toast]);
 
+  const navigateAdmin = (open: boolean) => {
+    setShowAdmin(open);
+    const nextUrl = open ? "/admin" : "/";
+    window.history.pushState({}, "", nextUrl);
+    window.scrollTo({ top: 0 });
+  };
+
+  const handleUpdateProducts = (next: Product[]) => {
+    setProducts(next);
+    saveProducts(next);
+  };
+
+  const handleUpdateSettings = (next: StoreSettings) => {
+    setSettings(next);
+    saveSettings(next);
+  };
+
   const totalFlavors = useMemo(
-    () => PRODUCTS.reduce((acc, p) => acc + p.options.length, 0),
-    []
+    () => products.reduce((acc, p) => acc + p.options.length, 0),
+    [products]
   );
 
   const filteredProducts = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return PRODUCTS.filter((p) => {
+    return products.filter((p) => {
       if (selectedCategory !== "all" && p.categoryId !== selectedCategory) {
         return false;
       }
@@ -70,7 +114,7 @@ export function App() {
       if (p.categoryName.toLowerCase().includes(q)) return true;
       return p.options.some((o) => o.label.toLowerCase().includes(q));
     });
-  }, [selectedCategory, search]);
+  }, [products, selectedCategory, search]);
 
   const groupedSections = useMemo(() => {
     if (selectedCategory !== "all") {
@@ -143,6 +187,18 @@ export function App() {
 
   const { total, totalItems } = computeCartTotals(cart);
 
+  if (showAdmin) {
+    return (
+      <AdminPanel
+        products={products}
+        settings={settings}
+        onUpdateProducts={handleUpdateProducts}
+        onUpdateSettings={handleUpdateSettings}
+        onBackToStore={() => navigateAdmin(false)}
+      />
+    );
+  }
+
   return (
     <div className="app-shell">
       <header className="site-header">
@@ -158,26 +214,26 @@ export function App() {
             }}
           >
             <img
-              src={STORE_INFO.logoUrl}
-              alt={STORE_INFO.name}
+              src={settings.logoUrl}
+              alt={settings.name}
               className="brand-logo"
             />
             <div className="brand-text">
-              <span className="brand-name">{STORE_INFO.name}</span>
+              <span className="brand-name">{settings.name}</span>
               <span className="brand-sub">Catálogo Online</span>
             </div>
           </a>
 
           <div className="header-actions">
             <a
-              href={`https://wa.me/${STORE_INFO.whatsappNumber}`}
+              href={`https://wa.me/${settings.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
               className="header-wa"
               aria-label="Falar no WhatsApp"
             >
               <MessageCircle size={18} />
-              <span className="hide-mobile">{STORE_INFO.whatsappDisplay}</span>
+              <span className="hide-mobile">{settings.whatsappDisplay}</span>
             </a>
 
             <button
@@ -205,13 +261,13 @@ export function App() {
                 <Flame size={14} /> Pedido rápido pelo WhatsApp
               </span>
               <h1>
-                Tudo para a sua sessão no <span>{STORE_INFO.name}</span>
+                Tudo para a sua sessão no <span>{settings.name}</span>
               </h1>
-              <p>{STORE_INFO.tagline}</p>
+              <p>{settings.tagline}</p>
 
               <div className="hero-stats">
                 <div className="stat">
-                  <strong>{PRODUCTS.length}</strong>
+                  <strong>{products.length}</strong>
                   <span>Produtos</span>
                 </div>
                 <div className="stat-divider" />
@@ -228,7 +284,7 @@ export function App() {
             </div>
 
             <div className="hero-logo-card" aria-hidden="true">
-              <img src={STORE_INFO.logoUrl} alt="" />
+              <img src={settings.logoUrl} alt="" />
             </div>
           </div>
         </section>
@@ -306,12 +362,16 @@ export function App() {
 
                 <div className="product-grid">
                   {section.products.map((product) => {
-                    const thumb = product.images[0]?.thumbUrl || product.images[0]?.url;
+                    const thumb =
+                      product.images[0]?.thumbUrl || product.images[0]?.url;
+                    const soldOut = !product.available;
                     return (
                       <article
                         key={product.id}
-                        className="product-card"
-                        onClick={() => setActiveProduct(product)}
+                        className={`product-card ${soldOut ? "sold-out" : ""}`}
+                        onClick={() => {
+                          if (!soldOut) setActiveProduct(product);
+                        }}
                       >
                         <div className="product-image">
                           {thumb ? (
@@ -323,10 +383,16 @@ export function App() {
                           ) : (
                             <div className="image-placeholder">Sem foto</div>
                           )}
-                          {product.promoTag && (
-                            <span className="card-badge promo">
-                              <Sparkles size={11} /> {product.promoTag}
+                          {soldOut ? (
+                            <span className="card-badge sold-out-badge">
+                              Esgotado
                             </span>
+                          ) : (
+                            product.promoTag && (
+                              <span className="card-badge promo">
+                                <Sparkles size={11} /> {product.promoTag}
+                              </span>
+                            )
                           )}
                           {product.images.length > 1 && (
                             <span className="card-badge photos">
@@ -361,13 +427,14 @@ export function App() {
                             <button
                               type="button"
                               className="add-btn"
+                              disabled={soldOut}
                               onClick={(e) => {
                                 e.stopPropagation();
-                                setActiveProduct(product);
+                                if (!soldOut) setActiveProduct(product);
                               }}
                               aria-label={`Escolher ${product.title}`}
                             >
-                              Escolher
+                              {soldOut ? "Esgotado" : "Escolher"}
                             </button>
                           </div>
                         </div>
@@ -385,28 +452,39 @@ export function App() {
         <div className="container footer-inner">
           <div className="footer-brand">
             <img
-              src={STORE_INFO.logoUrl}
-              alt={STORE_INFO.name}
+              src={settings.logoUrl}
+              alt={settings.name}
               className="footer-logo"
             />
             <div>
-              <strong>{STORE_INFO.name}</strong>
+              <strong>{settings.name}</strong>
               <p>Pedidos e dúvidas direto pelo WhatsApp.</p>
             </div>
           </div>
 
-          <a
-            href={`https://wa.me/${STORE_INFO.whatsappNumber}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-whatsapp footer-wa"
-          >
-            <MessageCircle size={18} />
-            <span>{STORE_INFO.whatsappDisplay}</span>
-          </a>
+          <div className="footer-actions">
+            <button
+              type="button"
+              className="admin-entry-btn"
+              onClick={() => navigateAdmin(true)}
+            >
+              <Lock size={14} /> Área Admin
+            </button>
+            <a
+              href={`https://wa.me/${settings.whatsappNumber}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-whatsapp footer-wa"
+            >
+              <MessageCircle size={18} />
+              <span>{settings.whatsappDisplay}</span>
+            </a>
+          </div>
         </div>
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} {STORE_INFO.name}</span>
+          <span>
+            © {new Date().getFullYear()} {settings.name}
+          </span>
           <span className="age-warning">
             18+ Venda proibida para menores de 18 anos.
           </span>
