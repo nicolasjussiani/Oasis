@@ -32,7 +32,7 @@ export interface Category {
 export const STORE_INFO = {
   name: "Oásis Lounge",
   tagline: "Essências, narguiles, carvão, alumínio e acessórios com pedido direto pelo WhatsApp.",
-  logoUrl: "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c771d4f19ba000708a745/25RRaMMyS-original-logo.webp",
+  logoUrl: "/images/logo.webp",
   primaryColor: "#ff5722",
   whatsappNumber: "5516996143653",
   whatsappDisplay: "(16) 99614-3653",
@@ -85,8 +85,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/3GkF0gV-5-original-CBDADCFADFDEDDE.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/uzpK2w0sCy-thumb-CBDADCFADFDEDDE.webp"
+        "url": "/images/691cc0d54f19ba0008da11ac-0.webp",
+        "thumbUrl": "/images/691cc0d54f19ba0008da11ac-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Al Fakher",
@@ -109,8 +109,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/IEqzC0upO-original-DDCCBAAACAFBAE.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/2UDPOztW-H-thumb-DDCCBAAACAFBAE.webp"
+        "url": "/images/684d843c4f19ba000708c57f-0.webp",
+        "thumbUrl": "/images/684d843c4f19ba000708c57f-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Boombastic",
@@ -144,8 +144,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/m1kcPU1RN-original-AEBFBBFAAEF.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/fYMbXGeAQH-thumb-AEBFBBFAAEF.webp"
+        "url": "/images/68dfcf3d4f19ba000901afe5-0.webp",
+        "thumbUrl": "/images/68dfcf3d4f19ba000901afe5-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Desvall",
@@ -183,8 +183,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/43TGnM2hC-original-FEFEFAABECEFB.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/bqEm5J1lBu-thumb-FEFEFAABECEFB.webp"
+        "url": "/images/684d834d4f19ba000708c53a-0.webp",
+        "thumbUrl": "/images/684d834d4f19ba000708c53a-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Adalya",
@@ -322,8 +322,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/U5xjW-DDS-original-DECBBBEABDFABD.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/e4EmB6vj9B-thumb-DECBBBEABDFABD.webp"
+        "url": "/images/68dae29d4f19ba0008eb14ae-0.webp",
+        "thumbUrl": "/images/68dae29d4f19ba0008eb14ae-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Factory",
@@ -376,8 +376,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Sg5w2Je1R-original-AEEBBFAEC.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/U5L3MG_9Dg-thumb-AEEBBFAEC.webp"
+        "url": "/images/684c82b44f19ba000708ac2c-0.webp",
+        "thumbUrl": "/images/684c82b44f19ba000708ac2c-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Gold Smoke",
@@ -435,8 +435,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/e0RSIINq4-original-FBAFDAFAB.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/xU9QU5-wO4-thumb-FBAFDAFAB.webp"
+        "url": "/images/684c8a864f19ba000708ae6a-0.webp",
+        "thumbUrl": "/images/684c8a864f19ba000708ae6a-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Haze",
@@ -514,8 +514,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/zooDmZROP-original-CABCAAEBADED.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/_F3KK8BiHp-thumb-CABCAAEBADED.webp"
+        "url": "/images/684d85254f19ba000708c5b2-0.webp",
+        "thumbUrl": "/images/684d85254f19ba000708c5b2-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Magic",
@@ -548,8 +548,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/JpmYBAmaw-original-EBADBEADBEFFDF.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/63nI6Ka01u-thumb-EBADBEADBEFFDF.webp"
+        "url": "/images/684c893f4f19ba000708ae43-0.webp",
+        "thumbUrl": "/images/684c893f4f19ba000708ae43-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Nay",
@@ -777,8 +777,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Ma9w8aiCm-original-ABADDEBBDABDEFDA.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/xyrM8fgyEH-thumb-ABADDEBBDABDEFDA.webp"
+        "url": "/images/684d86e04f19ba000708c603-0.webp",
+        "thumbUrl": "/images/684d86e04f19ba000708c603-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Onix",
@@ -906,8 +906,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/rKZUOADP9-original-AAEECABFDACFECF.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/KBflN8HZyi-thumb-AAEECABFDACFECF.webp"
+        "url": "/images/684d89124f19ba000708c661-0.webp",
+        "thumbUrl": "/images/684d89124f19ba000708c661-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Smyrna",
@@ -945,8 +945,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Jd0h8cJ6d-original-EAECCACBACAFAD.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Fxo6JFSLfW-thumb-EAECCACBACAFAD.webp"
+        "url": "/images/684c87df4f19ba000708adf2-0.webp",
+        "thumbUrl": "/images/684c87df4f19ba000708adf2-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Yeah",
@@ -979,8 +979,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/AjHyOTphJ-original-FDAAEDEBAEFCF.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/FHLD9Lk-qr-thumb-FDAAEDEBAEFCF.webp"
+        "url": "/images/684c7c114f19ba000708aa4a-0.webp",
+        "thumbUrl": "/images/684c7c114f19ba000708aa4a-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Ziggy",
@@ -1143,8 +1143,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/hGQlrHtiX-original-CDFBAFBAAABF.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/bEHsxZ--RN-thumb-CDFBAFBAAABF.webp"
+        "url": "/images/684c875a4f19ba000708addd-0.webp",
+        "thumbUrl": "/images/684c875a4f19ba000708addd-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Zomo",
@@ -1472,8 +1472,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/8ZJ-TtdDu-original-cddadcadccbe.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/_OKe1OxPl8-thumb-cddadcadccbe.webp"
+        "url": "/images/691cb5884f19ba0008da0f47-0.webp",
+        "thumbUrl": "/images/691cb5884f19ba0008da0f47-0-thumb.webp"
       }
     ],
     "variationName": "Sabores FM",
@@ -1546,8 +1546,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/ZTc5sTd0H-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/nutp8RpV15-thumb-.webp"
+        "url": "/images/68aa0d904f19ba000821f865-0.webp",
+        "thumbUrl": "/images/68aa0d904f19ba000821f865-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Pimp",
@@ -1605,8 +1605,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/mp6ruTCkl-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/vgKq_1Ev1-thumb-.webp"
+        "url": "/images/68aa081b4f19ba000821f796-0.webp",
+        "thumbUrl": "/images/68aa081b4f19ba000821f796-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Sense",
@@ -1659,8 +1659,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/iWCvrVol6-original-AEAECFABCEDCD.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/R5nLMJHKQV-thumb-AEAECFABCEDCD.webp"
+        "url": "/images/691cbf284f19ba0008da116e-0.webp",
+        "thumbUrl": "/images/691cbf284f19ba0008da116e-0-thumb.webp"
       }
     ],
     "variationName": "Sabores VGOD",
@@ -1723,8 +1723,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/EBWEUY2JC-original-CABDEBCDABBCB.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/cukymU_oy3-thumb-CABDEBCDABBCB.webp"
+        "url": "/images/68dfd0b14f19ba000901b02e-0.webp",
+        "thumbUrl": "/images/68dfd0b14f19ba000901b02e-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Volker",
@@ -1767,8 +1767,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Essências",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/ribH_A4n5-original-bdfeced.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/DHvDWn842-thumb-bdfeced.webp"
+        "url": "/images/68e2e9ed4f19ba0007ae4bfa-0.webp",
+        "thumbUrl": "/images/68e2e9ed4f19ba0007ae4bfa-0-thumb.webp"
       }
     ],
     "variationName": "Sabores Yeah",
@@ -1811,32 +1811,32 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Narguiles",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Sk04RzgkC-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/BQ_6AJTspo-thumb-.webp"
+        "url": "/images/68b248724f19ba00083d6a73-0.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-0-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/M4FIzIA7E-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/hMJVgNED_-thumb-.webp"
+        "url": "/images/68b248724f19ba00083d6a73-1.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-1-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/nMIggJhSli-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/_99uSqHhxp-thumb-.webp"
+        "url": "/images/68b248724f19ba00083d6a73-2.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-2-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/BHguUjHJcB-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/O60Vk5qZ63-thumb-.webp"
+        "url": "/images/68b248724f19ba00083d6a73-3.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-3-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/MpDrU4A-Li-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Dsbm6lDJOn-thumb-.webp"
+        "url": "/images/68b248724f19ba00083d6a73-4.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-4-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/gAvoTSyrkj-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/zGzBlzYvb4-thumb-.webp"
+        "url": "/images/68b248724f19ba00083d6a73-5.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-5-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/ELAEcLqfC-original-cbecaffceaccebcadbbb.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/-x7fVnHq6-thumb-cbecaffceaccebcadbbb.webp"
+        "url": "/images/68b248724f19ba00083d6a73-6.webp",
+        "thumbUrl": "/images/68b248724f19ba00083d6a73-6-thumb.webp"
       }
     ],
     "variationName": "Alfarid Storm",
@@ -1884,24 +1884,24 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Narguiles",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/eH90CZwbb-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/En34uCRYcC-thumb-.webp"
+        "url": "/images/68b24f544f19ba00083d6bb7-0.webp",
+        "thumbUrl": "/images/68b24f544f19ba00083d6bb7-0-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/si67B-zfc6-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Sb1dNURNPu-thumb-.webp"
+        "url": "/images/68b24f544f19ba00083d6bb7-1.webp",
+        "thumbUrl": "/images/68b24f544f19ba00083d6bb7-1-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/2pwnHfPmpV-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/1JfbRD5SBm-thumb-.webp"
+        "url": "/images/68b24f544f19ba00083d6bb7-2.webp",
+        "thumbUrl": "/images/68b24f544f19ba00083d6bb7-2-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Oj6hzqudW-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/CbAdvjZ3T-thumb-.webp"
+        "url": "/images/68b24f544f19ba00083d6bb7-3.webp",
+        "thumbUrl": "/images/68b24f544f19ba00083d6bb7-3-thumb.webp"
       },
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/9-bE-NLzyS-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/ZFupm82m-N-thumb-.webp"
+        "url": "/images/68b24f544f19ba00083d6bb7-4.webp",
+        "thumbUrl": "/images/68b24f544f19ba00083d6bb7-4-thumb.webp"
       }
     ],
     "variationName": "Alfarid Setop",
@@ -1949,8 +1949,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Rosh",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/QdQkKNB0u-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/HTERomvrY-thumb-.webp"
+        "url": "/images/68b343164f19ba000948700d-0.webp",
+        "thumbUrl": "/images/68b343164f19ba000948700d-0-thumb.webp"
       }
     ],
     "variationName": "Rosh Blend",
@@ -2014,8 +2014,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Mangueiras",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/IUSKiZgAA-original-.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/Wx3GyUwmy-thumb-.webp"
+        "url": "/images/68b3458e4f19ba0009487091-0.webp",
+        "thumbUrl": "/images/68b3458e4f19ba0009487091-0-thumb.webp"
       }
     ],
     "variationName": "Kit Mangueira de silicone",
@@ -2053,8 +2053,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Carvão",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/pugZiJFvT-original-eddfdd.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/oWihx04Dj-thumb-eddfdd.webp"
+        "url": "/images/68a9fd134f19ba000821f5bf-0.webp",
+        "thumbUrl": "/images/68a9fd134f19ba000821f5bf-0-thumb.webp"
       }
     ],
     "variationName": "Carvão",
@@ -2137,8 +2137,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Alumínio",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/H-nH67IRy-original-CDBBBBBEBECFA.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/n0xvCHKv2A-thumb-CDBBBBBEBECFA.webp"
+        "url": "/images/684d8e124f19ba000708c7a2-0.webp",
+        "thumbUrl": "/images/684d8e124f19ba000708c7a2-0-thumb.webp"
       }
     ],
     "variationName": "Alumínio",
@@ -2186,8 +2186,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Fogareiro",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/aXSl-P2Vk-original-EAEEBDBADADD.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/8rKDVqBi_x-thumb-EAEEBDBADADD.webp"
+        "url": "/images/684d8fb14f19ba000708c8f7-0.webp",
+        "thumbUrl": "/images/684d8fb14f19ba000708c8f7-0-thumb.webp"
       }
     ],
     "variationName": "Fogareiro",
@@ -2220,8 +2220,8 @@ export const PRODUCTS: Product[] = [
     "categoryName": "Acessórios",
     "images": [
       {
-        "url": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/rE8P8ZeXn-original-EAFCDCBDCFAEEC.webp",
-        "thumbUrl": "https://mycatalog.sfo3.digitaloceanspaces.com/uploads/684c77804f19ba000708a75c/UsJA8HWW96-thumb-EAFCDCBDCFAEEC.webp"
+        "url": "/images/684d92df4f19ba000708c999-0.webp",
+        "thumbUrl": "/images/684d92df4f19ba000708c999-0-thumb.webp"
       }
     ],
     "variationName": null,
