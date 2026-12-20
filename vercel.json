@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
+    "oasis": {
+      "root": "packages/oasis-storefront",
+      "framework": "vite"
+    },
     "dashboard": {
       "root": "packages/dashboard-starter",
       "framework": "vite"
@@ -12,12 +16,16 @@
   },
   "rewrites": [
     {
+      "source": "/admin/(.*)",
+      "destination": { "service": "dashboard" }
+    },
+    {
       "source": "/sellers/(.*)",
       "destination": { "service": "sellers" }
     },
     {
       "source": "/(.*)",
-      "destination": { "service": "dashboard" }
+      "destination": { "service": "oasis" }
     }
   ]
 }
