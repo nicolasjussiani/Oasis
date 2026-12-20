@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "dashboard": {
+      "root": "packages/dashboard-starter",
+      "framework": "vite"
+    },
+    "sellers": {
+      "root": "packages/seller-dashboard-starter",
+      "framework": "vite"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/sellers/(.*)",
+      "destination": { "service": "sellers" }
+    },
+    {
+      "source": "/(.*)",
+      "destination": { "service": "dashboard" }
+    }
+  ]
+}
